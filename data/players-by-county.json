@@ -1,126 +1,126 @@
 {
   "meta": {
-    "generated": "2026-09-16",
-    "source_fetched": "2026-09-16",
-    "total_players": 8201,
-    "current_members": 3765,
-    "matched": 8155,
-    "unmatched": 46,
-    "no_city": 32,
+    "generated": "2026-12-31",
+    "source_fetched": "2026-12-31",
+    "total_players": 8297,
+    "current_members": 3910,
+    "matched": 8249,
+    "unmatched": 48,
+    "no_city": 34,
     "coverage": 0.994
   },
   "counties": [
     {
       "code": "03",
       "name": "Oslo",
-      "total": 981,
-      "current": 330,
+      "total": 980,
+      "current": 333,
       "pro": 211,
-      "am": 770
+      "am": 769
     },
     {
       "code": "11",
       "name": "Rogaland",
-      "total": 651,
-      "current": 253,
-      "pro": 164,
-      "am": 487
+      "total": 660,
+      "current": 266,
+      "pro": 165,
+      "am": 495
     },
     {
       "code": "15",
       "name": "Møre og Romsdal",
-      "total": 478,
-      "current": 276,
+      "total": 480,
+      "current": 278,
       "pro": 144,
-      "am": 334
+      "am": 336
     },
     {
       "code": "18",
       "name": "Nordland",
-      "total": 236,
-      "current": 131,
-      "pro": 42,
-      "am": 194
+      "total": 241,
+      "current": 137,
+      "pro": 44,
+      "am": 197
     },
     {
       "code": "31",
       "name": "Østfold",
-      "total": 420,
-      "current": 199,
-      "pro": 82,
-      "am": 338
+      "total": 430,
+      "current": 211,
+      "pro": 83,
+      "am": 347
     },
     {
       "code": "32",
       "name": "Akershus",
-      "total": 1042,
-      "current": 500,
-      "pro": 186,
-      "am": 856
+      "total": 1049,
+      "current": 510,
+      "pro": 189,
+      "am": 860
     },
     {
       "code": "33",
       "name": "Buskerud",
-      "total": 370,
-      "current": 199,
-      "pro": 66,
-      "am": 304
+      "total": 374,
+      "current": 204,
+      "pro": 67,
+      "am": 307
     },
     {
       "code": "34",
       "name": "Innlandet",
-      "total": 888,
-      "current": 437,
-      "pro": 222,
-      "am": 666
+      "total": 910,
+      "current": 468,
+      "pro": 226,
+      "am": 684
     },
     {
       "code": "39",
       "name": "Vestfold",
-      "total": 558,
-      "current": 228,
-      "pro": 143,
-      "am": 415
+      "total": 565,
+      "current": 237,
+      "pro": 146,
+      "am": 419
     },
     {
       "code": "40",
       "name": "Telemark",
-      "total": 220,
-      "current": 108,
-      "pro": 88,
+      "total": 221,
+      "current": 111,
+      "pro": 89,
       "am": 132
     },
     {
       "code": "42",
       "name": "Agder",
-      "total": 559,
-      "current": 184,
-      "pro": 212,
-      "am": 347
+      "total": 571,
+      "current": 203,
+      "pro": 213,
+      "am": 358
     },
     {
       "code": "46",
       "name": "Vestland",
-      "total": 564,
-      "current": 256,
-      "pro": 138,
-      "am": 425
+      "total": 565,
+      "current": 258,
+      "pro": 137,
+      "am": 427
     },
     {
       "code": "50",
       "name": "Trøndelag",
-      "total": 1022,
-      "current": 539,
-      "pro": 279,
-      "am": 743
+      "total": 1033,
+      "current": 562,
+      "pro": 287,
+      "am": 746
     },
     {
       "code": "55",
       "name": "Troms",
-      "total": 136,
-      "current": 91,
-      "pro": 53,
-      "am": 83
+      "total": 140,
+      "current": 96,
+      "pro": 54,
+      "am": 86
     },
     {
       "code": "56",
@@ -132,9 +132,9 @@
     }
   ],
   "unknown": {
-    "total": 46,
-    "current": 12,
-    "pro": 13,
-    "am": 33
+    "total": 48,
+    "current": 14,
+    "pro": 14,
+    "am": 34
   }
 }

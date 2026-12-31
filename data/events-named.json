@@ -1,6 +1,726 @@
 {
-  "count": 316,
+  "count": 388,
   "events": [
+    {
+      "id": "102650",
+      "name": "Norgesmesterskapet i Diskgolf 2026",
+      "tier": "A",
+      "rawtier": "A",
+      "year": 2026,
+      "date": "2026-07-23",
+      "city": "Oslo",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "99359",
+      "name": "RPM Open 2026",
+      "tier": "A",
+      "rawtier": "A",
+      "year": 2026,
+      "date": "2026-08-14",
+      "city": "LINDESNES",
+      "cls": "Pro"
+    },
+    {
+      "id": "99803",
+      "name": "3rd annual Oslo Disc Golf Classic presented by MVP Disc Sports",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-06-20",
+      "city": "Oslo",
+      "cls": "Am"
+    },
+    {
+      "id": "102930",
+      "name": "Karidalen Open Presented by Trash Panda",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-08-15",
+      "city": "Lena",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "102039",
+      "name": "Krokhol Amateur Open 2026",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-07-18",
+      "city": "Oslo",
+      "cls": "Am"
+    },
+    {
+      "id": "99479",
+      "name": "NC 1 Master/Junior Ålgård",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-04-18",
+      "city": "Ålgård",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100003",
+      "name": "NC 1 Open Øverås - presented by Innova Champion Discs",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-05-08",
+      "city": "Vestnes",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "101080",
+      "name": "NC 2 Open Hestehagen",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-05-23",
+      "city": "Tønsberg",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "99302",
+      "name": "NC 2 Sandnes Master/Junior 2026 presented by Discmania",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-06-13",
+      "city": "Sandnes",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100258",
+      "name": "NC 3 Master/Junior Lersbrygga - Sponset av Alfa Discs",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-07-11",
+      "city": "Sande",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "103470",
+      "name": "NC 4 Master/Junior Jervskogen",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-08-08",
+      "city": "Hommelvik",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100441",
+      "name": "NC 4 Open Glåmos",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-07-31",
+      "city": "GLÅMOS",
+      "cls": "Pro"
+    },
+    {
+      "id": "99765",
+      "name": "NC 5 junior/master Furutangen 2026",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-08-22",
+      "city": "Nordre Osen",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100846",
+      "name": "NC 5 Open Kodal",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-09-04",
+      "city": "Kodal",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "101739",
+      "name": "NC3 Valdres Open presented by Discmania",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-06-05",
+      "city": "Leira",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "99805",
+      "name": "Nordisc Championship 2026 presented by MVP Disc Sports",
+      "tier": "B",
+      "rawtier": "XB",
+      "year": 2026,
+      "date": "2026-09-19",
+      "city": "Siggerud",
+      "cls": "Am"
+    },
+    {
+      "id": "99327",
+      "name": "Norgesmesterskapet i pargolf 2026 presentert av Latitude 64",
+      "tier": "B",
+      "rawtier": "XB",
+      "year": 2026,
+      "date": "2026-08-28",
+      "city": "Langevåg",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100384",
+      "name": "Skeikampen Open 2026",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-05-29",
+      "city": "Svingvoll",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "99898",
+      "name": "Sogn Open 2026 presented by Discmania",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-05-23",
+      "city": "Kaupanger",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "99880",
+      "name": "Tjing Open 2026 presented by Kastaplast",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-04-11",
+      "city": "Halden",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "99910",
+      "name": "Trondheim Open 2026 Presentert av Frisbeebutikken",
+      "tier": "B",
+      "rawtier": "B",
+      "year": 2026,
+      "date": "2026-08-14",
+      "city": "Tiller",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104247",
+      "name": "ADGT Lofoten",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-12",
+      "city": "Bøstad",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "103894",
+      "name": "ADGT Mo i Rana",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-06-06",
+      "city": "Mo i Rana",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104246",
+      "name": "ADGT Narvik",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-08",
+      "city": "Narvik",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104244",
+      "name": "ADGT Sortland",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-01",
+      "city": "Sortland",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100633",
+      "name": "Ankerskogen Open",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-06-20",
+      "city": "Hamar",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104060",
+      "name": "Drammen Open Presentert av We Are Disc Golf & Gyldenløve Bilservice",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-15",
+      "city": "Drammen",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "107310",
+      "name": "Eiker Grand Slam 2026 - by Alfa Discs",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-10-24",
+      "city": "Mjøndalen",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "101186",
+      "name": "Eiker Open 2026 - presentert av Alfa Discs",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-04-11",
+      "city": "Mjøndalen",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104623",
+      "name": "Fosenkraft Open - Fosen Tour",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-06-13",
+      "city": "Brekstad",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104086",
+      "name": "Framnes Open",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-02",
+      "city": "Norheimsund",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100439",
+      "name": "Glåmos Open Trønder Tour 2026 sponset av Frisbeebutikken",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-22",
+      "city": "GLÅMOS",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100870",
+      "name": "Hemne Open Trønder Tour 2026 sponset av Frisbeebutikken",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-23",
+      "city": "Kyrksæterøra",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "102730",
+      "name": "HyzerTour Klemetsrud 2026 | presented by HyzerShop.no",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-12",
+      "city": "Oslo",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "102305",
+      "name": "HyzerTour Stovner 2026 | presented by HyzerShop.no",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-22",
+      "city": "Oslo",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "98995",
+      "name": "Jessheim Open 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-02",
+      "city": "Jessheim",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100177",
+      "name": "Just for fun 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-04-25",
+      "city": "Sarpsborg",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "98848",
+      "name": "Kickoff Solliskogen 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-03-21",
+      "city": "Moss",
+      "cls": "Am"
+    },
+    {
+      "id": "107198",
+      "name": "Kjerringa Med Disken 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-19",
+      "city": "Hakadal",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "107959",
+      "name": "Klubbmesterskap Karmøy Diskgolfklubb",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-26",
+      "city": "Kopervik",
+      "cls": "Pro"
+    },
+    {
+      "id": "103481",
+      "name": "Konsmoparken - Lille Leland Open 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-04-18",
+      "city": "Konsmo",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "105548",
+      "name": "Konsmoparken Open 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-06-20",
+      "city": "Konsmo",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "107166",
+      "name": "Kåfjord Open høst 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-12",
+      "city": "Birtavarre",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "102746",
+      "name": "Kåfjord open vår 2026.",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-30",
+      "city": "Birtavarre",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104083",
+      "name": "Midnattsol Open 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-06-19",
+      "city": "Hammerfest",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "105622",
+      "name": "Nannestad Open 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-29",
+      "city": "Nannestad",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104771",
+      "name": "NM Hørselshemmede 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-06-06",
+      "city": "Sandnes",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100037",
+      "name": "Nordic Female Open",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-30",
+      "city": "Barkåker",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "99802",
+      "name": "Nordisc Tour Hestehagen 2026 presented by MVP Disc Sports",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-09",
+      "city": "Barkåker",
+      "cls": "Am"
+    },
+    {
+      "id": "100987",
+      "name": "Nordmørstour Øverås",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-22",
+      "city": "Øverås",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104645",
+      "name": "Nordnorsk mesterskap Harstad 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-05",
+      "city": "Hardtad",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "102224",
+      "name": "Opptur 2026 - Del 1: Flåklypa Sendeplatelag",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-09",
+      "city": "Lom",
+      "cls": "Am"
+    },
+    {
+      "id": "102472",
+      "name": "Rogalands Cup Sandnes",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-02",
+      "city": "Sandnes",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "106773",
+      "name": "Rogalandscup Sola",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-19",
+      "city": "Ræge",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100523",
+      "name": "Rørvik Open Trønder Tour 2026 sponset av Frisbeebutikken",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-07-04",
+      "city": "Rørvik",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100836",
+      "name": "Sandnes Parkettsliperi Challenge 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-03-21",
+      "city": "Sandnes",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "108042",
+      "name": "Selbu DiscGolfklubb Klubbmesterskap 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-25",
+      "city": "Selbu",
+      "cls": "Am"
+    },
+    {
+      "id": "104026",
+      "name": "Skogen Rundt 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-22",
+      "city": "Lillehammer",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100733",
+      "name": "Steinkjer Open Trønder Tour 2026 sponset av Frisbeebutikken",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-06-20",
+      "city": "Steinkjer",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "102447",
+      "name": "Stovner Open 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-30",
+      "city": "Oslo",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "101123",
+      "name": "Søgne Open",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-07-18",
+      "city": "Søgne",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100297",
+      "name": "Trehjørningen Open Trønder Tour 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-05",
+      "city": "Kvål",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "102330",
+      "name": "Trondheim Frisbeeklubb Klubbtur",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-04-11",
+      "city": "Vestnes",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "105462",
+      "name": "Vestkyst Touren 2026 Presented by Innova Europe - Kopervik",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-08",
+      "city": "Kopervik",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "104061",
+      "name": "Vestkyst Touren 2026 Presented by Innova Europe - Kulleseidkanalen",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-06-13",
+      "city": "Finnås",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100724",
+      "name": "VT TOUR 2026 sponset av Alfa Discs - Hestehagen",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-06-20",
+      "city": "Barkåker",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "100723",
+      "name": "VT TOUR 2026 sponset av Alfa Discs - Sande",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-04-25",
+      "city": "Sande i Vestfold",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "99806",
+      "name": "Øya Open 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-03-28",
+      "city": "Sarpsborg",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "103485",
+      "name": "Aa-gård Open - Vår 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-05-02",
+      "city": "Tennevoll",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "108440",
+      "name": "Aa-gård Open Høst 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-10-10",
+      "city": "Tennevoll",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "102363",
+      "name": "Ålgård Open",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-09-05",
+      "city": "Ålgård",
+      "cls": "Pro-Am"
+    },
+    {
+      "id": "102958",
+      "name": "Åpent Klubbmesterskap Tromsø Disksportklubb 2026",
+      "tier": "C",
+      "rawtier": "C",
+      "year": 2026,
+      "date": "2026-08-22",
+      "city": "Tromsø",
+      "cls": "Pro-Am"
+    },
     {
       "id": "90652",
       "name": "DGPT - Krokhol Open presented by Latitude 64",

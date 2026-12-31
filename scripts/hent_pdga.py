@@ -20,7 +20,7 @@ from pathlib import Path
 
 # ---- konfig -------------------------------------------------------------
 COUNTRY = "NO"
-YEARS = range(1990, 2026)  # 1990 t.o.m. 2025
+YEARS = range(1990, 2027)  # 1990 t.o.m. 2026
 LIMIT = 200  # maks per kall
 PAUSE = 0.3  # sekunder mellom kall (vær grei mot API-et)
 BASE = "https://api.pdga.com/services/json"

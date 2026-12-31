@@ -1,14 +1,14 @@
 {
   "meta": {
-    "n_events": 1243,
-    "cancelled": 21,
+    "n_events": 1526,
+    "cancelled": 25,
     "span": [
       2000,
-      2025
+      2026
     ],
     "first_year": 2000,
-    "peak_year": 2025,
-    "peak_count": 255
+    "peak_year": 2026,
+    "peak_count": 283
   },
   "levels": [
     "ES",
@@ -251,18 +251,27 @@
       "C": 228,
       "L": 3,
       "total": 255
+    },
+    {
+      "year": 2026,
+      "ES": 0,
+      "A": 2,
+      "B": 19,
+      "C": 254,
+      "L": 8,
+      "total": 283
     }
   ],
   "by_level_total": {
     "ES": 4,
-    "A": 21,
-    "B": 114,
-    "C": 1081,
-    "L": 23
+    "A": 23,
+    "B": 133,
+    "C": 1335,
+    "L": 31
   },
   "by_class": {
-    "Pro-Am": 1124,
-    "Am": 95,
-    "Pro": 24
+    "Pro-Am": 1358,
+    "Am": 140,
+    "Pro": 28
   }
 }
