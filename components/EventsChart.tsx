@@ -12,6 +12,7 @@ export type EventsYearRow = { year: number; total: number } & Record<
 
 export type EventsSummary = {
   meta: {
+    source_fetched: string;
     n_events: number;
     cancelled: number;
     span: [number, number];

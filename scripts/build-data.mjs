@@ -13,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { fetchedDate } from "./lib/fetched.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -177,6 +178,7 @@ const summary = {
     yr_top5: yrTop5,
   },
   meta: {
+    source_fetched: fetchedDate(src, rawPath),
     n_players: players.length,
     total_entries: totalEntries,
     span: [y0, y1],

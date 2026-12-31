@@ -47,6 +47,8 @@ export type Agg = {
 };
 
 export type Meta = {
+  /** Datoen rådataene ble hentet fra PDGA (YYYY-MM-DD) */
+  source_fetched: string;
   n_players: number;
   total_entries: number;
   span: [number, number];

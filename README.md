@@ -80,6 +80,10 @@ manglende felter, i stedet for å droppe dem stille. Les gjennom utskriften.
 plassere i et fylke. Legg sikre treff inn i `geo/overrides.json` (normalisert
 navn -> fylkeskode) og kjør på nytt. Resten havner ærlig i «Ukjent».
 
+Hentedatoen følger med fra rådataene til `meta.source_fetched` i aggregatene, og
+vises i bunnteksten. Milepælene redigeres for hånd: oppdater `updated` øverst i
+`data/milestones.json` når du endrer dem.
+
 ### 4. Sjekk og publiser
 
 ```bash

@@ -121,6 +121,9 @@ h1 .hl {
 .lede {
   @apply text-muted max-w-[64ch] text-[clamp(15px,1.6vw,17px)] m-0;
 }
+.page-updated {
+  @apply text-muted2 text-[13px] mt-3 mb-0;
+}
 header.hero {
   @apply pt-10 pb-2;
 }

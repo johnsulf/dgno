@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import milestonesData from "@/data/milestones.json";
 import { Milestone } from "@/lib/types";
 import MilestoneText from "@/components/MilestoneText";
+import { formatDate } from "@/lib/utils";
 
 const MILESTONES = (milestonesData as { milestones: Milestone[] }).milestones;
 
@@ -18,6 +19,12 @@ export default function MilepaelerPage() {
         <h1>Historiske milepæler</h1>
         <p className="lede">
           Fra det første norske PDGA-medlemmet i 1987 til i dag.
+        </p>
+        <p className="page-updated">
+          Sist oppdatert{" "}
+          <time dateTime={milestonesData.updated}>
+            {formatDate(milestonesData.updated)}
+          </time>
         </p>
       </div>
 

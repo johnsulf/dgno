@@ -4,6 +4,7 @@ import countyPaths from "@/data/norway-counties-paths.json";
 import CountyMap from "@/components/CountyMap";
 import { CountyPaths, PlayersByCounty } from "@/lib/types";
 import { nf } from "@/lib/heat";
+import { formatDate } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: "PDGA-medlemmer per fylke",
@@ -52,7 +53,7 @@ export default function FylkerPage() {
           velges det største. Bosted er det som står i profilen i dag, ikke da
           medlemmet var aktivt. «Alle registrerte» inkluderer utløpte
           medlemskap; «Aktive medlemmer» er de med gyldig medlemskap per{" "}
-          {meta.source_fetched ?? meta.generated}. Pro/am-fordelingen gjelder
+          {formatDate(meta.source_fetched ?? meta.generated)}. Pro/am-fordelingen gjelder
           alle registrerte. Kartet viser kun aggregerte tall, ingen
           enkeltmedlemmer, i tråd med PDGAs vilkår.
         </p>

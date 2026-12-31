@@ -1,4 +1,10 @@
+import summary from "@/data/summary.json";
+import events from "@/data/events-summary.json";
+import { formatDate } from "@/lib/utils";
+
 export default function Footer() {
+  const playersFetched = summary.meta.source_fetched;
+  const eventsFetched = events.meta.source_fetched;
   const year = new Date().getFullYear();
   return (
     <footer>
@@ -44,7 +50,16 @@ export default function Footer() {
         <b>Hvilke turneringer er med?</b> Turneringssiden inneholder alle PDGA-sanksjonerte turneringer arrangert i Norge. Se Turneringer for detaljer. Spillerstatistikkene inneholder alle turneringer de har spilt uavhengig av hvor.
       </div>
       <div className="prov" style={{ borderTop: "none", paddingTop: 10 }}>
-        <b>Oppdatering.</b> Dataene oppdateres etter nyttår hvert år.
+        <b>Oppdatering.</b>{" "}
+        {playersFetched === eventsFetched ? (
+          <>Dataene ble sist oppdatert {formatDate(playersFetched)}.</>
+        ) : (
+          <>
+            Spillerdataene ble sist oppdatert {formatDate(playersFetched)} og
+            turneringsdataene {formatDate(eventsFetched)}.
+          </>
+        )}{" "}
+        De oppdateres normalt én gang i året, rundt nyttår.
       </div>
       <div className="prov" style={{ borderTop: "none", paddingTop: 10 }}>
         Laget av{" "}

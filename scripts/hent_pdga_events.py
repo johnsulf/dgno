@@ -16,6 +16,7 @@ Skriv aldri passordet inn i denne fila - den ligger i git.
 """
 
 import requests, time, json, sys, os
+from datetime import date
 from pathlib import Path
 
 # ---- konfig -------------------------------------------------------------
@@ -108,6 +109,7 @@ def main():
     data = {
         "country": COUNTRY,
         "years": [YEARS.start, YEARS.stop - 1],
+        "fetched": date.today().isoformat(),
         "count": len(rows),
         "events": rows,
     }

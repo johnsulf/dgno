@@ -13,6 +13,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { fetchedDate } from "./lib/fetched.mjs";
 
 // ---- filtre -------------------------------------------------------------
 // PDGA oppgir ikke rundeantall, men varighet er en god proxy: endagsturneringer
@@ -166,6 +167,7 @@ const peak = byYear.reduce((a, b) => (b.total >= a.total ? b : a), byYear[0]);
 
 const summary = {
   meta: {
+    source_fetched: fetchedDate(src, rawPath),
     n_events: forSummary.length,
     cancelled,
     span: [years[0], years[years.length - 1]],
